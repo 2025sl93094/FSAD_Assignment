@@ -1,0 +1,17 @@
+# Frontend
+statiox-frontend/node_modules/
+statiox-frontend/dist/
+statiox-frontend/.env
+statiox-frontend/.env.local
+
+# Backend
+statiox-backend/target/
+statiox-backend/.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
